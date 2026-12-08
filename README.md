@@ -28,6 +28,10 @@ The paper examines the three engines that underlie mainstream browsing (Chromium
 
 *(A citable DOI will be added here once the paper is deposited on Zenodo.)*
 
+## TPAC 2026 breakout materials
+
+The paper was the basis for a W3C TPAC 2026 breakout session, "The Browser as a Universal Interpreter." The session's proposal, slides, speaker script, official transcript, and the post-session analysis are in the [tpac-2026/](tpac-2026/) folder.
+
 ## Feedback and review
 
 This is a review draft. Technical corrections, source checks, and suggestions are welcome — please open an [issue](../../issues) or contact the author directly.
