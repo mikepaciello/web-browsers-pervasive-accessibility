@@ -6,6 +6,8 @@
 
 > **Status:** Version 1.14 (December 2026). Work in progress — a review draft, subject to peer review for accuracy. Figures and claims are sourced but not yet independently verified by reviewers.
 
+See the [changelog](CHANGELOG.md) for what changed between versions.
+
 ---
 
 ## Read the paper
