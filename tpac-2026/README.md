@@ -8,6 +8,10 @@ This folder holds the supporting materials for the TPAC 2026 breakout session th
 
 ## Contents
 
+### Session record
+
+- **[SESSION_NOTES.md](SESSION_NOTES.md)** — what the session was, where the paper and materials are, and a plain note on minutes and the W3C transcript policy.
+
 ### Session materials
 
 - **[TPAC_Breakout_Proposal.pdf](TPAC_Breakout_Proposal.pdf)** ([Word](TPAC_Breakout_Proposal.docx)) — the breakout session proposal.
